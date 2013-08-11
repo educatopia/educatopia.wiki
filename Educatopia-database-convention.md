@@ -9,13 +9,13 @@ Currently it contains these collections: *exercises*
 ***
 
 We use the following fields for the elements inside *exercises*:
+
 `_id`: internal mongodb identifier for elements - it somehow composes out of the time the element was created
 
 `credits`: amount of credits that this exercise awards you with
 
 `[difficulty]`: difficulty rating, should be a number
 
-`[given]`: facts that the task tells us
 
 `id`:  wtf? do we need our own identifier?!
 
@@ -32,4 +32,5 @@ We use the following fields for the elements inside *exercises*:
 `task`: HTML (**WIP will be changed to markdown**) describing the task at hand
 
 `approach`
+
 `[flags]`
