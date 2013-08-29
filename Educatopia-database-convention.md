@@ -1,36 +1,33 @@
 As we are using a schemaless mongodb, we'll just call this convention.
 This document shall explain the several educatopia databases and their collections.
-Fields that are optional inside collections are enclosed in `[braces]`.
 
-# educatopia
+# Educatopia
 In the database called `educatopia` we store general information about educatopia as well as core content.
-Currently it contains these collections: *exercises*
 
-***
-
-We use the following fields for the elements inside *exercises*:
-
-`_id`: internal mongodb identifier for elements - it somehow composes out of the time the element was created
-
-`credits`: amount of credits that this exercise awards you with
-
-`[difficulty]`: difficulty rating, should be a number
+Currently it contains following collections:
 
 
-`id`:  wtf? do we need our own identifier?!
+## Exercises
 
-`note`: user formatted string that should contain information about where this exercise originates from
+Documents in the exercises collection have following schema:
 
-`revisions`: **WIP** field that contains the number of revisions that this task has gone through
+```
+{
+    _id: new BSON.ObjectID() // Internal mongodb identifier for elements (build from time, machine identifier, process id and counter starting with a random value)
+    current: { // The current version of the exercise
+        credits: "[1-10]", // Amount of credits that this exercise awards you with
+        difficulty: "]0-1[", // Difficulty rating,
+        urlid: "base64-String", // Short ID for URL leading to this exercise
+        note: "", // Additional information (origin, background, …)
+        solutions: [""], // Equally correct solutions in markdown
+        subjects: [""], // subjects this exercise belongs to
+        tags: [""], // 'Things this exercise should be associated with'
+        task: "", // Description of the exercise in markdown
+        approach: "", // Steps to come to a solution in markdown
+        hints: [""], // Help to solve the exercise
+        flags: [""] // Problems with this exercise
+    },
+    history: [{}] // Previous versions of the exercise
+}
+```
 
-`solutions`: array of strings containing the HTML (**WIP will be changed to markdown**) for the solution
-
-`subjects`: array of strings denoting the subjects this exercise belongs to
-
-`tags`: array of strings tagging the content
-
-`task`: HTML (**WIP will be changed to markdown**) describing the task at hand
-
-`approach`
-
-`[flags]`
