@@ -30,4 +30,16 @@ Documents in the exercises collection have following schema:
     history: [{}] // Previous versions of the exercise
 }
 ```
+## Users
+Inside the users collection, we store data that is used to identify users
 
+...
+{
+    _id: "MongoDB internal ID",
+    name: "users real name",
+    username: "user pseudonyme",
+    email: "blabla@blubb.io",
+    password: "password..."
+    staging: "whether user has completed registration yet, or only clicked the link inside his email"
+}
+...
