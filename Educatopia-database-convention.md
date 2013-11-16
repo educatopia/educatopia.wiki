@@ -33,7 +33,7 @@ Documents in the exercises collection have following schema:
 ## Users
 Inside the users collection, we store data that is used to identify users
 
-...
+```
 {
     _id: "MongoDB internal ID",
     name: "users real name",
@@ -42,4 +42,4 @@ Inside the users collection, we store data that is used to identify users
     password: "password..."
     staging: "whether user has completed registration yet, or only clicked the link inside his email"
 }
-...
+```
