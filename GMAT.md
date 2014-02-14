@@ -40,9 +40,9 @@ After Ben Franklin returned from his visit to the Iroquois Nation, the founding 
 
 - [ ] the founding fathers created a constitution that resembled these of the Native Americans
 - [ ] the founding fathers created a constitution that those of the Native Americans resembled
-- [x] the founding fathers created a constitution that resembled those of the Native Americans
+- [ ] the founding fathers created a constitution that resembled those of the Native Americans
 - [ ] the founding fathers, resembling the Native Americans, created a constitution
-- [ ] the founding fathers created a constitution resembling the Native Americans'
+- [x] the founding fathers created a constitution resembling the Native Americans'
 
 
 ## 5
@@ -60,8 +60,8 @@ Scientists believe that the great white shark has evolved from the megalodon, a 
 
 For Romanian farmers, rain dances called paparudas are an important ritual, used to invoke rain and guarantee a successful harvest.
 
-- [x] For Romanian farmers, rain dances called paparudas are an important ritual
-- [ ] For Romanian farmers, rain dances called paparudas are important rituals
+- [ ] For Romanian farmers, rain dances called paparudas are an important ritual
+- [x] For Romanian farmers, rain dances called paparudas are important rituals
 - [ ] For a Romanian farmer, rain dances called paparudas are an important ritual
 - [ ] For Romanian farmers, a rain dance called paparudas are an important ritual
 - [ ] For Romanian farmers, a rain dance called paparudas are important rituals
@@ -82,9 +82,9 @@ In The Matrix, Neo can choose either the blue pill, which will allow him to forg
 
 Although the Wright Brothers' first plane only flew 120 feet, it was an instrumental moment in aviation history.
 
-- [x] plane only flew 120 feet, it was an instrumental moment in aviation history
+- [ ] plane only flew 120 feet, it was an instrumental moment in aviation history
 - [ ] plane flew only 120 feet, an instrumental moment in aviation history
-- [ ] plane flew only 120 feet, the event was an instrumental moment in aviation history
+- [x] plane flew only 120 feet, the event was an instrumental moment in aviation history
 - [ ] plane only flew 120 feet, the plane was an instrumental moment in aviation history
 - [ ] plane only flew 120 feet, aviation history was an instrumental moment
 
@@ -138,10 +138,10 @@ Tourist information, such as maps, accommodations, or rest area locations, are p
 
 According to a survey by the National Education Association, the average number of days in a school year across the fifty states have increased by nearly thirty five percent since 1950.
 
-- [x] the average number of days in a school year across the fifty states have increased
+- [ ] the average number of days in a school year across the fifty states have increased
 - [ ] across the fifty states, the average number of days in a school year have increased
 - [ ] the average number of days, across the fifty states, in a school year have increased
-- [ ] the average number of calendar days in a school year across the fifty states has increased
+- [x] the average number of calendar days in a school year across the fifty states has increased
 - [ ] the average numbers of calendar days in a school year across the fifty states has increased
 
 
@@ -184,10 +184,10 @@ equivalent to the student's GPA.
 Counting each of the nine planets and their many moons. there is 162 known and accepted celestial bodies in our solar system.
 
 - [ ] Counting each of the nine planets and its many moons, there is
-- [ ] Counting each of the nine planets and its many moons, there are
+- [x] Counting each of the nine planets and its many moons, there are
 - [ ] Counting each of the nine planets and their many moons, there is
 - [ ] Counting everyone of the nine planets and their many moons, there are
-- [x] Counting each of the nine planets and their many moons, there are
+- [ ] Counting each of the nine planets and their many moons, there are
 
 
 ## 18
@@ -195,8 +195,8 @@ Counting each of the nine planets and their many moons. there is 162 known and a
 Upon hearing of the chairman's illness, the committee motioned to postpone their next meeting until after he was released from the hospital.
 
 - [ ] to postpone their next meeting until after they were released
-- [x] to postpone their next meeting until after he or she was released
-- [ ] to postpone its next meeting until after he was released
+- [ ] to postpone their next meeting until after he or she was released
+- [x] to postpone its next meeting until after he was released
 - [ ] to postpone their next meeting until after he was released
 - [ ] to postpone its next meeting until after each was released
 
